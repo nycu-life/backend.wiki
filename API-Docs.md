@@ -11,7 +11,7 @@ Header: `Authorization` 欄位為 `Bearer {token}`
 
 Example.
 
-```curl https://nycu.me/api/ -H "Authorization: Bearer {token}```
+```curl https://nycu.me/api/ -H "Authorization: Bearer {token}"```
 
 ### JWT Payload
 
