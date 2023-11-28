@@ -11,7 +11,7 @@ Header: `Authorization` 欄位為 `Bearer {token}`
 
 Example.
 
-```curl https://api.nycu.me/ -H "Authorization: Bearer {token}```
+```curl https://nycu.me/api/ -H "Authorization: Bearer {token}```
 
 ### JWT Payload
 
@@ -34,7 +34,7 @@ exp, iat, iss, nbf, uid, username, email
 Example.
 
 ```
-# curl https://api.nycu.me/oauth/{code}
+# curl https://nycu.me/api/oauth/{code}
 {
   "token": {token}
 }
@@ -81,7 +81,7 @@ Error Types:
 
 ### [POST] Apply Domain Name: `/domains/<path:domain>`
 
-You would call `https://api.nycu.me/domains/me/nycu/test` in order to apply `test.nycu.me`.
+You would call `https://nycu.me/api/domains/me/nycu/test` in order to apply `test.nycu.me`.
 
 You must be logged to do it.
 
@@ -94,7 +94,7 @@ You must be logged to do it.
 Example:
 
 ```
-# Calling https://api.nycu.me/domains/me/nctu/test
+# Calling https://nycu.me/api/domains/me/nctu/test
 Status: 403
 {
   "errorType": "DNSErrors.NotAllowedDomain",
@@ -103,7 +103,7 @@ Status: 403
 ```
 
 ```
-# Calling https://api.nycu.me/domains/me/nycu/test
+# Calling https://nycu.me/api/domains/me/nycu/test
 Status: 200
 {
   "msg": "ok
@@ -124,7 +124,7 @@ You must be logged to do it.
 
 Example.
 ```
-# Calling https://api.nycu.me/domains/me/nycu/test
+# Calling https://nycu.me/api/domains/me/nycu/test
 Status: 403
 {
   "errorType": "DNSErrors.AssignedDomainName",
@@ -133,7 +133,7 @@ Status: 403
 ```
 
 ```
-# Calling https://api.nycu.me/domains/me/nycu/test
+# Calling https://nycu.me/api/domains/me/nycu/test
 Status: 200
 {
   "msg": "ok"
@@ -165,7 +165,7 @@ Allowed types:
 
 Example.
 ```
-# Calling https://api.nycu.me/ddns/me/nycu/test/records/A/140.113.89.32
+# Calling https://nycu.me/api/ddns/me/nycu/test/records/A/140.113.89.32
 Status: 200
 {
   "msg": "ok"
