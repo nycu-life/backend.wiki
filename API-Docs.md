@@ -2,7 +2,7 @@
 
 ## General
 
-現 API Server: api.nycu.me，需 HTTPS
+現 API Server: nycu.me，需 HTTPS
 
 ### How to pass user token?
 
